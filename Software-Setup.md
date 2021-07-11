@@ -47,5 +47,6 @@ python -m pip install PyQt5
 <sub>If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)</sub>
 * Install [Visual Studio Code](https://code.visualstudio.com/#alt-downloads) .deb ARM 64 version (If prompted for password use "raspberry")
 
-
+## Remote SSH Setup
+Use this guideline to configure the [remote ssh development](https://github.com/Hydriot/IoT-Node/wiki/Remote-SSH-Development-Setup)
 
