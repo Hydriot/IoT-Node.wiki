@@ -15,6 +15,15 @@ Recommend remote setup where you use a stronger developer machine and code remot
 * Configure Run logic (Cntr+D) to specify display targets
 
 ## The Raspberry Pi
+You could do this directly but opening a PowerShell SSH terminal might be easier.
+
+* Install GIT `sudo apt install git-all`
+* Clone the remote directory (If you want to make changes first fork to your account)
+```Console
+cd
+mkdir hydriot
+git clone https://github.com/Hydriot/IoT-Node.git
+```
 * Install a new instance of Python 3.9 and PIP
 * Install Visual Studio Code
 * Install the necessary Python libraries
