@@ -4,6 +4,7 @@
 Recommend remote setup where you use a stronger developer machine and code remotely using VS Code over SSH.
 
 **Developer Machine**
+Assume machine is on a Microsoft platform, else adjust for destination platform
 * Install Python
 * Install PIP (Even on windows)
 * Install Visual Studio Code
@@ -17,6 +18,7 @@ Recommend remote setup where you use a stronger developer machine and code remot
 ## The Raspberry Pi
 You could do this directly but opening a PowerShell SSH terminal might be easier.
 
+* Update environment `sudo apt update`
 * Install GIT `sudo apt install git-all`
 * Clone the remote directory (If you want to make changes first fork to your account)
 ```Console
@@ -25,9 +27,14 @@ cd hydriot
 git clone https://github.com/Hydriot/IoT-Node.git
 ```
 * Install a new instance of Python 3.9 and PIP
-* Install Visual Studio Code
+```Console
+sudo apt install python3.9
+sudo apt-get install python3-pip
+alias python=python3
+sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.9 1
+python -m pip install --upgrade pip
+```
 * Install the necessary Python libraries
-
 ```Console
 python -m pip install dependency-injector
 python -m pip install asyncio
@@ -37,6 +44,7 @@ python -m pip install requests
 python -m pip install sip
 python -m pip install PyQt5
 ```
+* Install Visual Studio Code
 
 If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)
 
