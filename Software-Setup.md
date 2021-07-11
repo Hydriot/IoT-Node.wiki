@@ -12,7 +12,7 @@ Assume machine is on a Microsoft platform, else adjust for destination platform
 
 **Visual Studio Code**
 * Install Extensions: Python, Remote Development, Pylance, Code Runner
-* [Setup Remote SSH]((https://github.com/Hydriot/IoT-Node/wiki/Remote-SSH-Development-Setup)) (Certificates) configuration with static IP's
+* [Setup Remote SSH](https://github.com/Hydriot/IoT-Node/wiki/Remote-SSH-Development-Setup) (Certificates) configuration with static IP's
 * Configure Run logic (Cntr+D) to specify display targets
 
 ## The Raspberry Pi
