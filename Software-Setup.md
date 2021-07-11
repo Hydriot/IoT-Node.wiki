@@ -6,9 +6,9 @@ Recommend remote setup where you use a stronger developer machine and code remot
 **Developer Machine**
 Assume machine is on a Microsoft platform, else adjust for destination platform
 * Install [Python](https://www.python.org/downloads/windows/)
-* Install PIP (Even on windows)
-* Install Visual Studio Code
-* Install VcXsrv (If windows environment)
+* Install PIP (For windows [follow this instructions](https://phoenixnap.com/kb/install-pip-windows))
+* Install [Visual Studio Code](https://code.visualstudio.com/)
+* Install [VcXsrv](https://sourceforge.net/projects/vcxsrv/) (If windows environment)
 
 **Visual Studio Code**
 * Install Extensions: Python, Remote Development, Pylance, Code Runner
