@@ -5,7 +5,7 @@ Recommend remote setup where you use a stronger developer machine and code remot
 
 **Developer Machine**
 Assume machine is on a Microsoft platform, else adjust for destination platform
-* Install Python
+* Install [Python](https://www.python.org/downloads/windows/)
 * Install PIP (Even on windows)
 * Install Visual Studio Code
 * Install VcXsrv (If windows environment)
@@ -44,8 +44,8 @@ python -m pip install requests
 python -m pip install sip
 python -m pip install PyQt5
 ```
-__If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)__
-* Install [Visual Studio Code](https://code.visualstudio.com/#alt-downloads)
+<sub>If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)</sub>
+* Install [Visual Studio Code](https://code.visualstudio.com/#alt-downloads) .deb ARM 64 version (If prompted for password use "raspberry")
 
 
 
