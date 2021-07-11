@@ -12,7 +12,7 @@ Assume machine is on a Microsoft platform, else adjust for destination platform
 
 **Visual Studio Code**
 * Install Extensions: Python, Remote Development, Pylance, Code Runner
-* Setup Remote SSH (Certificates) configuration with static IP's
+* [Setup Remote SSH]((https://github.com/Hydriot/IoT-Node/wiki/Remote-SSH-Development-Setup)) (Certificates) configuration with static IP's
 * Configure Run logic (Cntr+D) to specify display targets
 
 ## The Raspberry Pi
@@ -47,6 +47,4 @@ python -m pip install PyQt5
 <sub>If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)</sub>
 * Install [Visual Studio Code](https://code.visualstudio.com/#alt-downloads) .deb ARM 64 version (If prompted for password use "raspberry")
 
-## Remote SSH Setup
-Use this guideline to configure the [remote ssh development](https://github.com/Hydriot/IoT-Node/wiki/Remote-SSH-Development-Setup)
 
