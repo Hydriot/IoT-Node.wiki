@@ -44,7 +44,8 @@ python -m pip install requests
 python -m pip install sip
 python -m pip install PyQt5
 ```
-* Install Visual Studio Code
+__If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)__
+* Install [Visual Studio Code](https://code.visualstudio.com/#alt-downloads)
 
-If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)
+
 
