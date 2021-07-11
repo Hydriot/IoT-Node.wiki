@@ -10,7 +10,7 @@ Recommend remote setup where you use a stronger developer machine and code remot
 * Install VcXsrv (If windows environment)
 
 **Visual Studio Code**
-* Install Extensions: Python, Remote Development, Pylance
+* Install Extensions: Python, Remote Development, Pylance, Code Runner
 * Setup Remote SSH (Certificates) configuration with static IP's
 * Configure Run logic (Cntr+D) to specify display targets
 
@@ -20,8 +20,8 @@ You could do this directly but opening a PowerShell SSH terminal might be easier
 * Install GIT `sudo apt install git-all`
 * Clone the remote directory (If you want to make changes first fork to your account)
 ```Console
-cd
 mkdir hydriot
+cd hydriot
 git clone https://github.com/Hydriot/IoT-Node.git
 ```
 * Install a new instance of Python 3.9 and PIP
