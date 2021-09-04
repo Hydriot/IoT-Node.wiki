@@ -22,7 +22,6 @@ This will help you configure your Rasberry Pi.
 
 * Change root (pi) password
 * Connect to Internet (WiFi/LAN)
-* Install [Visual Studio Code](https://code.visualstudio.com/#alt-downloads) .deb ARM 64 version (If prompted for password use "raspberry")
 * Basic Configuration
 
 ![Basic Pi Configuration](https://github.com/Hydriot/IoT-Node/blob/main/resources/PiConfiguration.PNG?raw=true)
@@ -31,6 +30,7 @@ This will help you configure your Rasberry Pi.
 Connect remotely using PowerShell [ssh pi@x.x.x.x]
 
 * Update environment `sudo apt update`
+* Get VS Code `sudo apt install code`
 * Install GIT `sudo apt install git-all`
 * Clone the remote directory (If you want to make changes first fork to your account)
 ```Console
