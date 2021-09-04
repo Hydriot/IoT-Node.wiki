@@ -16,7 +16,17 @@ Assume machine is on a Microsoft platform, else adjust for destination platform
 * Configure Run logic (Cntr+D) to specify display targets
 
 ## The Raspberry Pi
-You could do this directly but opening a PowerShell SSH terminal might be easier.
+This will help you configure your Rasberry Pi.
+
+### On the Pi (Connect with Screen and Keyboard)
+
+* Change root (pi) password
+* Connect to Internet (WiFi/LAN)
+* Basic Configuration
+![Basic Pi Configuration](https://github.com/Hydriot/IoT-Node/blob/main/resources/PiConfiguration.PNG?raw=true)
+
+### Terminal (Can be done remotely)
+Connect remotely using PowerShell [ssh pi@x.x.x.x]
 
 * Update environment `sudo apt update`
 * Install GIT `sudo apt install git-all`
