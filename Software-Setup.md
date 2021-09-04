@@ -38,7 +38,23 @@ mkdir hydriot
 cd hydriot
 git clone https://github.com/Hydriot/IoT-Node.git
 ```
-* Install a new instance of Python 3.9 and PIP
+* Install a new instance of Python 3.9.1 [Details](https://itheo.tech/install-python-3-9-on-raspberry-pi)
+```Console
+sudo apt-get update
+sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev
+
+wget https://www.python.org/ftp/python/3.9.1/Python-3.9.1.tar.xz
+tar xf Python-3.9.1.tar.xz
+cd Python-3.9.1
+./configure --prefix=/usr/local/opt/python-3.9.1
+make -j 4
+sudo make altinstall
+
+MAKE PRIMARY
+sudo update-alternatives --config python
+python -V
+```
+
 ```Console
 sudo apt install python3.9
 sudo apt-get install python3-pip
