@@ -23,6 +23,7 @@ This will help you configure your Rasberry Pi.
 * Change root (pi) password
 * Connect to Internet (WiFi/LAN)
 * Basic Configuration
+
 ![Basic Pi Configuration](https://github.com/Hydriot/IoT-Node/blob/main/resources/PiConfiguration.PNG?raw=true)
 
 ### Terminal (Can be done remotely)
