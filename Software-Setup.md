@@ -50,7 +50,6 @@ cd Python-3.9.1
 make -j 4
 sudo make altinstall
 
-MAKE PRIMARY
 sudo update-alternatives --config python
 python -V
 ```
