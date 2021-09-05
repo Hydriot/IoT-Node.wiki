@@ -60,14 +60,14 @@ sudo make altinstall
 python3 -V
 ```
 
-* Make Python 3.9.1 the default (Restart after making change) and check with `python -V`
+* Make Python 3.9.1 the default (Restart after making change) update alias in `nano ~/.bashrc`
 ```Console
-nano ~/.bashrc
- change..
-alias python=/usr/bin/python2.7
- to
 alias python=/usr/bin/python-3.9.1/bin/python3.9
+alias python2=/usr/bin/python2.7
+alias python3=/usr/bin/python-3.9.1/bin/python3.9
 ```
+* Verify that default python points to 3.9.1 `python -V`
+
 * Install PIP
 
 ```Console
