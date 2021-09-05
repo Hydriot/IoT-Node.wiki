@@ -86,32 +86,36 @@ sudo git clone https://github.com/Hydriot/IoT-Node.git
 
 <sub>If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)</sub>
 ```Console
-# ## Qt5 # # #
+
+CD /home/installers
+
 sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 	
 ## SIP
 wget https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz
 tar -xzvf sip-4.19.25.tar.gz
 cd sip-4.19.25
-sudo /usr/local/bin/python3.9 configure.py
+sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
 sudo make
 sudo make install
+cd ..
 	
 ## PyQt-builder
 wget https://riverbankcomputing.com/pypi/packages/PyQt/PyQt-builder-1.10.1.tar.gz#md5=464914685b6730a031809eb8384294a8
 tar -xzvf PyQt-builder-1.10.1.tar.gz
 cd PyQt-builder-1.10.1
-sudo /usr/local/bin/python3.9 setup.py install
+sudo /usr/bin/python-3.9.1/bin/python3.9 setup.py install
+cd ..
 	
 ## PyQT5
 wget https://riverbankcomputing.com/pypi/packages/PyQt5/PyQt5-5.15.5.dev2105211352.tar.gz#md5=0ddb127ce2aa509829edc5082f887654
 tar -xzvf PyQt5-5.15.5.dev2105211352.tar.gz
 cd PyQt5-5.15.5.dev2105211352
-sudo /usr/local/bin/python3.9 configure.py
+sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
 ## Take some time
 sudo make
 ## Can take hours
-sudo make install
-	
+sudo make install	
 Python -m pip install PyQt5.sip
+cd ..
 ```
