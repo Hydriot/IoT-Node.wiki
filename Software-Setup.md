@@ -50,7 +50,7 @@ sudo make altinstall
 
 python3 -V
 ```
-* Make Python 3.9.1 the default (Restart after making change) update alias in `nano ~/.bashrc`
+* Make Python 3.9.1 the default (Restart after making change) update alias in `sudo nano ~/.bashrc`
 ```Console
 alias python=/usr/bin/python-3.9.1/bin/python3.9
 alias python2=/usr/bin/python2.7
@@ -63,6 +63,7 @@ alias python3=/usr/bin/python-3.9.1/bin/python3.9
 ```Console
 sudo apt-get install python3-pip
 python -m pip install --upgrade pip
+python -m pip install --upgrade pip setuptools wheel
 ```
 * Install the necessary Python libraries
 ```Console
