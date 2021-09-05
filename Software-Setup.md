@@ -79,8 +79,8 @@ python -m pip install PyQt5
 * Install GIT `sudo apt install git-all`
 * Clone the remote directory (If you want to make changes first fork to your account)
 ```Console
-mkdir hydriot
-cd hydriot
+mkdir /home/hydriot
+cd /home/hydriot
 git clone https://github.com/Hydriot/IoT-Node.git
 ```
 
