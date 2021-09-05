@@ -50,8 +50,8 @@ sudo mkdir /home/installers
 cd /home/installers 
 sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev
 
-wget https://www.python.org/ftp/python/3.9.1/Python-3.9.1.tar.xz
-tar xf Python-3.9.1.tar.xz
+sudo wget https://www.python.org/ftp/python/3.9.1/Python-3.9.1.tar.xz
+sudo tar xf Python-3.9.1.tar.xz
 cd Python-3.9.1
 ./configure --prefix=/usr/bin/python-3.9.1 --enable-optimizations
 make -j 4
