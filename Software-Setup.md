@@ -104,6 +104,7 @@ sudo make install
 cd ..
 	
 ## PyQt-builder
+Python -m pip install PyQt5.sip
 python -m pip install https://riverbankcomputing.com/pypi/packages/PyQt-builder/PyQt_builder-1.11.0.dev2108251448-py3-none-any.whl#md5=81c543ca6cd157f1f8dad1157cfc947e
 	
 ## PyQT5
@@ -115,6 +116,5 @@ sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
 sudo make
 ## Can take hours
 sudo make install	
-Python -m pip install PyQt5.sip
 cd ..
 ```
