@@ -51,11 +51,20 @@ make -j 4
 sudo make altinstall
 
 sudo update-alternatives --config python
-python -V
+
 ```
 
+* Make Python 3.9.1 the default (Restart after making change) and check with `python -V`
 ```Console
-sudo apt install python3.9
+nano ~/.bashrc
+ change..
+alias python=/usr/bin/python2.7
+ to
+alias python=/usr/local/opt/python-3.9.1/bin/python3.9
+```
+* Install PIP
+
+```Console
 sudo apt-get install python3-pip
 alias python=python3
 sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.9 1
