@@ -104,16 +104,12 @@ sudo make install
 cd ..
 	
 ## PyQt-builder
-sudo wget https://riverbankcomputing.com/pypi/packages/PyQt/PyQt-builder-1.10.1.tar.gz#md5=464914685b6730a031809eb8384294a8
-sudo tar -xzvf PyQt-builder-1.10.1.tar.gz
-cd PyQt-builder-1.10.1
-sudo /usr/bin/python-3.9.1/bin/python3.9 setup.py install
-cd ..
+python -m pip install https://riverbankcomputing.com/pypi/packages/PyQt-builder/PyQt_builder-1.11.0.dev2108251448-py3-none-any.whl#md5=81c543ca6cd157f1f8dad1157cfc947e
 	
 ## PyQT5
-sudo wget https://riverbankcomputing.com/pypi/packages/PyQt5/PyQt5-5.15.5.dev2105211352.tar.gz#md5=0ddb127ce2aa509829edc5082f887654
-sudo tar -xzvf PyQt5-5.15.5.dev2105211352.tar.gz
-cd PyQt5-5.15.5.dev2105211352
+sudo wget https://riverbankcomputing.com/pypi/packages/PyQt5/PyQt5-5.15.5.dev2108100905.tar.gz#md5=b39c03d821123c37715daffb0c1c3bb1
+sudo tar -xzvf PyQt5-5.15.5.dev2108100905.tar.gz
+cd PyQt5-5.15.5.dev2108100905
 sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
 ## Take some time
 sudo make
