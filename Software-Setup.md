@@ -66,7 +66,7 @@ alias python=/usr/bin/python-3.9.1/bin/python3.9
 alias python2=/usr/bin/python2.7
 alias python3=/usr/bin/python-3.9.1/bin/python3.9
 ```
-* Verify that default python points to 3.9.1 `python -V`
+* Verify that default python points to 3.9.1 `python -V` more detail `python -m site`
 
 * Install PIP
 
