@@ -59,7 +59,7 @@ nano ~/.bashrc
  change..
 alias python=/usr/bin/python2.7
  to
-alias python=/usr/local/opt/python-3.9.1/bin/python3.9
+alias python=/usr/bin/python-3.9.1/bin/python3.9
 ```
 * Install PIP
 
