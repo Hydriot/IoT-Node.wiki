@@ -46,7 +46,7 @@ sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev 
 wget https://www.python.org/ftp/python/3.9.1/Python-3.9.1.tar.xz
 tar xf Python-3.9.1.tar.xz
 cd Python-3.9.1
-./configure --prefix=/usr/local/opt/python-3.9.1
+./configure --prefix=/usr/bin/python-3.9.1 --enable-optimizations
 make -j 4
 sudo make altinstall
 
@@ -66,8 +66,6 @@ alias python=/usr/local/opt/python-3.9.1/bin/python3.9
 
 ```Console
 sudo apt-get install python3-pip
-alias python=python3
-sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.9 1
 python -m pip install --upgrade pip
 ```
 * Install the necessary Python libraries
