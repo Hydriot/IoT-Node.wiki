@@ -50,8 +50,7 @@ cd Python-3.9.1
 make -j 4
 sudo make altinstall
 
-sudo update-alternatives --config python
-
+python3 -V
 ```
 
 * Make Python 3.9.1 the default (Restart after making change) and check with `python -V`
