@@ -29,20 +29,11 @@ This will help you configure your Rasberry Pi.
 ### Terminal (Can be done remotely)
 Connect remotely using PowerShell [ssh pi@x.x.x.x]
 
-* Update environment `sudo apt update`
-* Get VS Code `sudo apt install code`
-* Install GIT `sudo apt install git-all`
-* Clone the remote directory (If you want to make changes first fork to your account)
-```Console
-mkdir hydriot
-cd hydriot
-git clone https://github.com/Hydriot/IoT-Node.git
-```
 * Update the Raspberry Pi
 ```Console
+sudo apt update
 sudo apt full-upgrade
 ```
-
 * Install a new instance of Python 3.9.1 [Details](https://itheo.tech/install-python-3-9-on-raspberry-pi)
 ```Console
 sudo apt-get update
@@ -59,7 +50,6 @@ sudo make altinstall
 
 python3 -V
 ```
-
 * Make Python 3.9.1 the default (Restart after making change) update alias in `nano ~/.bashrc`
 ```Console
 alias python=/usr/bin/python-3.9.1/bin/python3.9
@@ -84,6 +74,15 @@ python -m pip install requests
 python -m pip install sip
 python -m pip install PyQt5
 ```
+* Get VS Code `sudo apt install code`
+* Install GIT `sudo apt install git-all`
+* Clone the remote directory (If you want to make changes first fork to your account)
+```Console
+mkdir hydriot
+cd hydriot
+git clone https://github.com/Hydriot/IoT-Node.git
+```
+
 <sub>If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)</sub>
 ```Console
 # ## Qt5 # # #
