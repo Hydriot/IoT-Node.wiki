@@ -74,12 +74,14 @@ python -m pip install requests
 python -m pip install RPi.GPIO
 ```
 * Try to install the default sip and PyQT5 although this usually does not work
+sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 python -m pip install sip
 python -m pip install PyQt5
 
 * Get VS Code `sudo apt install code`
 * Install GIT `sudo apt install git-all`
 * Clone the remote directory (If you want to make changes first fork to your account)
+
 ```Console
 sudo mkdir /home/pi/hydriot
 cd /home/pi/hydriot
@@ -88,12 +90,11 @@ sudo git clone https://github.com/Hydriot/IoT-Node.git
 
 <sub>If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)</sub>
 
-SIP 4.19.25 - https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz
-PyQT5 5.15.4 - https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz
+* SIP 4.19.25 - https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz
+* PyQT5 5.15.4 - https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz
 
 ```Console
 CD /home/installers
-sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 
 sudo wget https://path/filename.tar.gz
 sudo tar -xzvf filename.tar.gz
@@ -102,4 +103,4 @@ sudo python configure.py
 sudo make
 sudo make install
 ```
-*Double check the "python" destination, even with my aliases set up I had to use '/usr/bin/python-3.9.1/bin/python3.9'
+_*Double check the "python" destination, even with my aliases set up I had to use '/usr/bin/python-3.9.1/bin/python3.9'_
