@@ -103,6 +103,7 @@ cd filename
 sudo python configure.py
 sudo make
 sudo make install
+cd ..
 ```
 <sub>Double check the "python" destination, even with my aliases set up I had to use the direct path to the right executable '/usr/bin/python-3.9.1/bin/python3.9'</sub>
 
