@@ -104,4 +104,4 @@ sudo python configure.py
 sudo make
 sudo make install
 ```
-_*Double check the "python" destination, even with my aliases set up I had to use '/usr/bin/python-3.9.1/bin/python3.9'_
+<sub>Double check the "python" destination, even with my aliases set up I had to use '/usr/bin/python-3.9.1/bin/python3.9'</sub>
