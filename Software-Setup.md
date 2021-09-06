@@ -40,7 +40,6 @@ sudo apt-get update
 sudo mkdir /home/installers
 cd /home/installers 
 sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev
-
 sudo wget https://www.python.org/ftp/python/3.9.1/Python-3.9.1.tar.xz
 sudo tar xf Python-3.9.1.tar.xz
 cd Python-3.9.1
@@ -88,33 +87,19 @@ sudo git clone https://github.com/Hydriot/IoT-Node.git
 ```
 
 <sub>If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)</sub>
+
+SIP 4.19.25 - https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz
+PyQT5 5.15.4 - https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz
+
 ```Console
-
 CD /home/installers
-
 sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
-	
-## SIP
-sudo wget https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz
-sudo tar -xzvf sip-4.19.25.tar.gz
-cd sip-4.19.25
-sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
+
+sudo wget https://path/filename.tar.gz
+sudo tar -xzvf filename.tar.gz
+cd filename
+sudo python configure.py
 sudo make
 sudo make install
-cd ..
-	
-## PyQt-builder
-Python -m pip install PyQt5.sip
-python -m pip install https://riverbankcomputing.com/pypi/packages/PyQt-builder/PyQt_builder-1.11.0.dev2108251448-py3-none-any.whl#md5=81c543ca6cd157f1f8dad1157cfc947e
-	
-## PyQT5
-sudo wget https://riverbankcomputing.com/pypi/packages/PyQt5/PyQt5-5.15.5.dev2108100905.tar.gz#md5=b39c03d821123c37715daffb0c1c3bb1
-sudo tar -xzvf PyQt5-5.15.5.dev2108100905.tar.gz
-cd PyQt5-5.15.5.dev2108100905
-sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
-## Take some time
-sudo make
-## Can take hours
-sudo make install	
-cd ..
 ```
+*Double check the "python" destination, even with my aliases set up I had to use '/usr/bin/python-3.9.1/bin/python3.9'
