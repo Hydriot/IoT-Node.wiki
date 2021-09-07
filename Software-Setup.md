@@ -87,7 +87,7 @@ cd /home/pi/hydriot
 sudo git clone https://github.com/Hydriot/IoT-Node.git
 ```
 
-<sub>If PyQt5 does not install then you might need to build it manually (Take a decent amount of hours but possible)</sub>
+<sub>The default PyQt5 does not install from PIP for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
 
 ### Source Files
 * [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
