@@ -93,12 +93,12 @@ sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 * [PyQt5 5.15.4](https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz)
 
 ```Console
-CD /home/installers
+cd /home/installers
 
 sudo wget https://path/filename.tar.gz
 sudo tar -xzvf filename.tar.gz
 cd filename
-sudo python configure.py
+sudo python-3.9.1/bin/python3.9 configure.py
 sudo make
 sudo make install
 cd ..
