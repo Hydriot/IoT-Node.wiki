@@ -72,14 +72,6 @@ python -m pip install smbus
 python -m pip install requests
 python -m pip install RPi.GPIO
 ```
-
-* Try to install the default sip and PyQT5 although this usually does not work
-```Console
-sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
-```
-_python -m pip install sip_
-_python -m pip install PyQt5_
-
 * Get VS Code `sudo apt install code`
 * Install GIT `sudo apt install git-all`
 
@@ -90,7 +82,11 @@ cd /home/pi/hydriot
 sudo git clone https://github.com/Hydriot/IoT-Node.git
 ```
 
-<sub>The default PyQt5 does not install from PIP for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
+* Try to install the default sip and PyQT5 although this usually does not work
+```Console
+sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
+```
+<sub>The default PyQt5 does not install from PIP [SIP | PYQT5] for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
 
 ### Source Files
 * [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
