@@ -36,7 +36,6 @@ sudo apt full-upgrade
 ```
 * Install a new instance of Python 3.9.1 [Details](https://itheo.tech/install-python-3-9-on-raspberry-pi)
 ```Console
-sudo apt-get update
 sudo mkdir /home/installers
 cd /home/installers 
 sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev
