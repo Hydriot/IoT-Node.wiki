@@ -94,6 +94,7 @@ sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 
 ```Console
 cd /home/installers
+/usr/bin/python-3.9.1/bin/python3.9 -m pip config set global.target /home/pi/.local/lib/python3.9/site-packages
 
 sudo wget https://path/filename.tar.gz
 sudo tar -xzvf filename.tar.gz
@@ -103,6 +104,6 @@ sudo make
 sudo make install
 cd ..
 ```
-<sub>Double check the "python" destination, even with my aliases set up I had to use the direct path to the right executable '/usr/bin/python-3.9.1/bin/python3.9'</sub>
+<sub>I have experiences various issues with the PyQt5 manual installation (a) The aliases do not work need to install using the full path to python and (b) when using the full path it does not get installed to the same site-packages folder that the normal pip installations. </sub>
 
-* Ensure all the correct packages are installed `python -m pip list`
+<sub>hen you have to troubleshoot ensure you check that installations happen on the right version through `python -m pip list` and check with normal ls in all the site-package folders that the package is in the same folder that the other pip modules using `python -m site`</sub>
