@@ -99,7 +99,7 @@ cd /home/installers
 sudo wget https://path/filename.tar.gz
 sudo tar -xzvf filename.tar.gz
 cd filename
-sudo python-3.9.1/bin/python3.9 configure.py
+sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
 sudo make
 sudo make install
 cd ..
