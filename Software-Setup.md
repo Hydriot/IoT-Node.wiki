@@ -106,4 +106,4 @@ cd ..
 ```
 <sub>I have experiences various issues with the PyQt5 manual installation (a) The aliases do not work need to install using the full path to python and (b) when using the full path it does not get installed to the same site-packages folder that the normal pip installations. </sub>
 
-<sub>hen you have to troubleshoot ensure you check that installations happen on the right version through `python -m pip list` and check with normal ls in all the site-package folders that the package is in the same folder that the other pip modules using `python -m site`</sub>
+<sub>When you have strange mismatch issues, ensure you check that installations happen on the right version through `python -m pip list` and check with normal ls in all the site-package folders that the package is in the same folder that the other pip modules using `python -m site`</sub>
