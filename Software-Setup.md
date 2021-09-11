@@ -80,6 +80,7 @@ python -m pip install RPi.GPIO
 sudo mkdir /home/pi/hydriot
 cd /home/pi/hydriot
 sudo git clone https://github.com/Hydriot/IoT-Node.git
+sudo chown pi -R /home/pi/hydriot/IoT-Node/
 ```
 
 * Try to install the default sip and PyQT5 although this usually does not work
