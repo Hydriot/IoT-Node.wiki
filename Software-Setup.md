@@ -61,7 +61,7 @@ alias python3=/usr/bin/python-3.9.1/bin/python3.9
 * Install PIP
 
 ```Console
-sudo apt-get install python3-pip
+python -m ensurepip
 python -m pip install --upgrade pip
 python -m pip install --upgrade pip setuptools wheel
 ```
