@@ -98,7 +98,6 @@ cd /home/installers
 
 * [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
 * [PyQt5 5.15.4](https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz)
-* [PyQt5.sip](https://riverbankcomputing.com/pypi/packages/PyQt5-sip/PyQt5_sip-12.9.0.tar.gz#md5=f845ecde70bc288b511ac61dbb1f7269)
 
 ```Console
 ## Repeat for each of the above links
@@ -111,8 +110,13 @@ sudo make install
 cd ..
 ```
 
+* [PyQt5.sip](https://riverbankcomputing.com/pypi/packages/PyQt5-sip/PyQt5_sip-12.9.0.tar.gz#md5=f845ecde70bc288b511ac61dbb1f7269)
 ```Console
-## Install PyQt5.sip
+sudo wget https://path/filename.tar.gz
+sudo tar -xzvf filename.tar.gz
+cd filename
+sudo /usr/bin/python-3.9.1/bin/python3.9 setup.py install
+cd ..
 ```
 
 <sub>I have experiences various issues with the PyQt5 manual installation (a) The aliases do not work need to install using the full path to python and (b) when using the full path it does not get installed to the same site-packages folder that the normal pip installations. </sub>
