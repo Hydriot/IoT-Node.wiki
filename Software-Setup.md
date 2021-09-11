@@ -64,17 +64,6 @@ python -m pip install --upgrade pip
 python -m pip install --upgrade pip setuptools wheel
 ```
 
-* Get VS Code `sudo apt install code`
-* Install GIT `sudo apt install git-all`
-
-* Clone the remote directory (If you want to make changes first fork to your account)
-```Console
-sudo mkdir /home/pi/hydriot
-cd /home/pi/hydriot
-sudo git clone https://github.com/Hydriot/IoT-Node.git
-sudo chown pi -R /home/pi/hydriot/IoT-Node/
-```
-
 * Try to install the default sip and PyQT5 although this usually does not work
 ```Console
 sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
@@ -124,3 +113,15 @@ python -m pip install smbus
 python -m pip install requests
 python -m pip install RPi.GPIO
 ```
+
+* Get VS Code `sudo apt install code`
+* Install GIT `sudo apt install git-all`
+
+* Clone the remote directory (If you want to make changes first fork to your account)
+```Console
+sudo mkdir /home/pi/hydriot
+cd /home/pi/hydriot
+sudo git clone https://github.com/Hydriot/IoT-Node.git
+sudo chown pi -R /home/pi/hydriot/IoT-Node/
+```
+
