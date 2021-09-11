@@ -89,14 +89,18 @@ sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 ```
 <sub>The default PyQt5 does not install from PIP [SIP | PYQT5] for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
 
-### Source Files
-* [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
-* [PyQt5 5.15.4](https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz)
+### Manually Install PyQt5
 
 ```Console
 cd /home/installers
 /usr/bin/python-3.9.1/bin/python3.9 -m pip config set global.target /home/pi/.local/lib/python3.9/site-packages
+```
 
+* [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
+* [PyQt5 5.15.4](https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz)
+
+```Console
+## Repeat for each of the above links
 sudo wget https://path/filename.tar.gz
 sudo tar -xzvf filename.tar.gz
 cd filename
@@ -105,6 +109,11 @@ sudo make
 sudo make install
 cd ..
 ```
+
+```Console
+## Install PyQt5.sip
+```
+
 <sub>I have experiences various issues with the PyQt5 manual installation (a) The aliases do not work need to install using the full path to python and (b) when using the full path it does not get installed to the same site-packages folder that the normal pip installations. </sub>
 
-<sub>When you have strange mismatch issues, ensure you check that installations happen on the right version through `python -m pip list` and check with normal ls in all the site-package folders that the package is in the same folder that the other pip modules using `python -m site`</sub>
+<sub>When you have strange mismatch issues, ensure you check that installations happen on the right version through `python -m pip list` and check with normal ls in all the site-package folders that the package is in the same folder that the other pip modules using `python -m site` the source for these files can be found on [riverbankcomputing (Official Source)](https://riverbankcomputing.com/pypi/packages)</sub>
