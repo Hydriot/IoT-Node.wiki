@@ -98,6 +98,7 @@ cd /home/installers
 
 * [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
 * [PyQt5 5.15.4](https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz)
+* [PyQt5.sip](https://riverbankcomputing.com/pypi/packages/PyQt5-sip/PyQt5_sip-12.9.0.tar.gz#md5=f845ecde70bc288b511ac61dbb1f7269)
 
 ```Console
 ## Repeat for each of the above links
