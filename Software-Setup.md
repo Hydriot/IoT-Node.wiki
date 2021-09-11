@@ -127,6 +127,5 @@ sudo git clone https://github.com/Hydriot/IoT-Node.git
 sudo chown pi -R /home/pi/hydriot/IoT-Node/
 ```
 * Setup VS Code
-** Install Python Extension
-** Select Interpretor > Cntr+Shift+P > Python: Select Interpretor
-** 
+* Install Python Extensions (Python, Code Runner)
+* Select Interpretor > Cntr+Shift+P > Python: Select Interpretor
