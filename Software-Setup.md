@@ -48,6 +48,8 @@ sudo make altinstall
 
 python3 -V
 ```
+
+* Create new virtual environment `python3 -m venv .venv`
 * Make Python 3.9.1 the default (Restart after making change) update alias in `sudo nano ~/.bashrc`
 ```Console
 alias python=/usr/bin/python-3.9.1/bin/python3.9
@@ -124,4 +126,7 @@ cd /home/pi/hydriot
 sudo git clone https://github.com/Hydriot/IoT-Node.git
 sudo chown pi -R /home/pi/hydriot/IoT-Node/
 ```
-
+* Setup VS Code
+** Install Python Extension
+** Select Interpretor > Cntr+Shift+P > Python: Select Interpretor
+** 
