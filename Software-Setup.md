@@ -35,7 +35,7 @@ sudo apt update
 sudo apt full-upgrade
 sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev
 ```
-* Prepare installation location
+* Prepare installation location (Might need to redo chown on the installer folder)
 ```Console
 sudo mkdir /home/installers
 sudo chown pi -R /home/installers
@@ -58,41 +58,27 @@ python3 -V
 > alias python2=/usr/bin/python2.7 <br>
 > alias python3=/usr/bin/python-3.9.1/bin/python3.9 <br>
 
-* Verify that default python points to 3.9.1 `python -V` more detail `python -m site`
 * Restart the PI
+* Verify that default python points to 3.9.1 `python -V` more detail `python -m site`
 * Install PIP
 
 ```Console
 python -m ensurepip
 python -m pip install --upgrade pip
 python -m pip install --upgrade pip setuptools wheel
-
-cd
-find . -name 'pip.conf'
-## Update path from above results
-sudo nano ./.config/pip/pip.conf
 ```
 > [global] <br>
 > user = true <br>
 > target = /usr/bin/python-3.9.1/lib/python3.9/site-packages <br>
 
-<< Update from here >>
-
-
-
-
 * Try to install the default sip and PyQT5 although this usually does not work
+
 ```Console
 sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 ```
 <sub>The default PyQt5 does not install from PIP [SIP | PYQT5] for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
 
 ### Manually Install PyQt5
-
-```Console
-cd /home/installers
-/usr/bin/python-3.9.1/bin/python3.9 -m pip config set global.target /home/pi/.local/lib/python3.9/site-packages
-```
 
 * [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
 * [PyQt5 5.15.4](https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz)
@@ -102,9 +88,9 @@ cd /home/installers
 sudo wget https://path/filename.tar.gz
 sudo tar -xzvf filename.tar.gz
 cd filename
-sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
-sudo make
-sudo make install
+/usr/bin/python-3.9.1/bin/python3.9 configure.py
+make
+make install
 cd ..
 ```
 
