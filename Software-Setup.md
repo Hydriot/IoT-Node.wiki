@@ -68,9 +68,6 @@ python -m ensurepip
 python -m pip install --upgrade pip
 python -m pip install --upgrade pip setuptools wheel
 ```
-> [global] <br>
-> user = true <br>
-> target = /usr/bin/python-3.9.1/lib/python3.9/site-packages <br>
 
 * Try to install the default sip and PyQT5 although this usually does not work
 
@@ -78,10 +75,16 @@ python -m pip install --upgrade pip setuptools wheel
 sudo chown pi -R /home/installers
 sudo chown pi -R /usr/bin/python-3.9.1
 sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
+## Set the SIP to user specific defaults
+python -m pip config set global.target /usr/bin/python-3.9.1/lib/python3.9/site-packages
+sudo nano ./.config/pip/pip.conf
 ```
-<sub>The default PyQt5 does not install from PIP [SIP | PYQT5] for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
+> [global] <br>
+> user = true <br>
+> target = /usr/bin/python-3.9.1/lib/python3.9/site-packages <br>
 
 ### Manually Install PyQt5
+<sub>The default PyQt5 does not install from PIP [SIP | PYQT5] for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
 
 * [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
 * [PyQt5 5.15.4](https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz)
