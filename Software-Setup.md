@@ -24,6 +24,7 @@ This will help you configure your Rasberry Pi.
 * Connect to Internet (WiFi/LAN)
 * Update when prompted
 * Basic Configuration
+
 ![Basic Pi Configuration](https://github.com/Hydriot/IoT-Node/blob/main/resources/PiConfiguration.PNG?raw=true)
 
 ### Terminal (Can be done remotely)
