@@ -87,25 +87,26 @@ sudo nano ./.config/pip/pip.conf
 ### Manually Install PyQt5
 <sub>The default PyQt5 does not install from PIP [SIP | PYQT5] for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
 
-* [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
-* [PyQt5 5.15.4](https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz)
-
 ```Console
-## Repeat for each of the above links
-sudo wget https://path/filename.tar.gz
-sudo tar -xzvf filename.tar.gz
-cd filename
-/usr/bin/python-3.9.1/bin/python3.9 configure.py
+sudo wget https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz
+sudo tar -xzvf sip-4.19.25.tar.gz
+cd sip-4.19.25
+sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
 make
 make install
 cd ..
-```
 
-* [PyQt5.sip](https://riverbankcomputing.com/pypi/packages/PyQt5-sip/PyQt5_sip-12.9.0.tar.gz#md5=f845ecde70bc288b511ac61dbb1f7269)
-```Console
-sudo wget https://path/filename.tar.gz
-sudo tar -xzvf filename.tar.gz
-cd filename
+sudo wget https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz
+sudo tar -xzvf PyQt5-5.15.4.tar.gz
+cd PyQt5-5.15.4
+sudo /usr/bin/python-3.9.1/bin/python3.9 configure.py
+make
+make install
+cd ..
+
+sudo wget https://riverbankcomputing.com/pypi/packages/PyQt5-sip/PyQt5_sip-12.9.0.tar.gz#md5=f845ecde70bc288b511ac61dbb1f7269
+sudo tar -xzvf PyQt5_sip-12.9.0.tar.gz
+cd PyQt5_sip-12.9.0
 sudo /usr/bin/python-3.9.1/bin/python3.9 setup.py install
 cd ..
 ```
