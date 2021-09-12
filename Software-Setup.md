@@ -75,6 +75,8 @@ python -m pip install --upgrade pip setuptools wheel
 * Try to install the default sip and PyQT5 although this usually does not work
 
 ```Console
+sudo chown pi -R /home/installers
+sudo chown pi -R /usr/bin/python-3.9.1
 sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 ```
 <sub>The default PyQt5 does not install from PIP [SIP | PYQT5] for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
