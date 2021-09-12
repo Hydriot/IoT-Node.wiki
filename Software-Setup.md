@@ -59,7 +59,7 @@ python3 -V
 > alias python3=/usr/bin/python-3.9.1/bin/python3.9 <br>
 
 * Verify that default python points to 3.9.1 `python -V` more detail `python -m site`
-
+* Restart the PI
 * Install PIP
 
 ```Console
