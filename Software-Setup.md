@@ -81,7 +81,8 @@ sudo nano ./.config/pip/pip.conf
 ```
 > [global] <br>
 > user = true <br>
-> target = /usr/bin/python-3.9.1/lib/python3.9/site-packages <br>
+> target = /usr/bin/python-3.9.1/lib/python3.9/site-packages <be>
+* Reboot the Raspberry Pi
 
 ### Manually Install PyQt5
 <sub>The default PyQt5 does not install from PIP [SIP | PYQT5] for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
