@@ -22,8 +22,8 @@ This will help you configure your Rasberry Pi.
 
 * Change root (pi) password
 * Connect to Internet (WiFi/LAN)
+* Update when prompted
 * Basic Configuration
-
 ![Basic Pi Configuration](https://github.com/Hydriot/IoT-Node/blob/main/resources/PiConfiguration.PNG?raw=true)
 
 ### Terminal (Can be done remotely)
@@ -33,23 +33,25 @@ Connect remotely using PowerShell [ssh pi@x.x.x.x]
 ```Console
 sudo apt update
 sudo apt full-upgrade
+sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev
 ```
-* Install a new instance of Python 3.9.1 [Details](https://itheo.tech/install-python-3-9-on-raspberry-pi)
+* Prepare installation location
 ```Console
 sudo mkdir /home/installers
-cd /home/installers 
-sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev
+sudo chown pi -R /home/installers
+cd /home/installers
+```
+* Install a new instance of Python 3.9.1 [Details](https://itheo.tech/install-python-3-9-on-raspberry-pi)
+
+```Console
 sudo wget https://www.python.org/ftp/python/3.9.1/Python-3.9.1.tar.xz
 sudo tar xf Python-3.9.1.tar.xz
 cd Python-3.9.1
-./configure --prefix=/usr/bin/python-3.9.1 --enable-optimizations
+./configure --prefix=/usr/bin/python-3.9.1
 make -j 4
 sudo make altinstall
-
 python3 -V
 ```
-
-* Create new virtual environment `python3 -m venv .venv`
 * Make Python 3.9.1 the default (Restart after making change) update alias in `sudo nano ~/.bashrc`
 ```Console
 alias python=/usr/bin/python-3.9.1/bin/python3.9
@@ -64,7 +66,20 @@ alias python3=/usr/bin/python-3.9.1/bin/python3.9
 python -m ensurepip
 python -m pip install --upgrade pip
 python -m pip install --upgrade pip setuptools wheel
+
+cd
+find . -name 'pip.conf'
+## Update path from above results
+sudo nano ./.config/pip/pip.conf
 ```
+> [global] <br>
+> user = true <br>
+> target = /usr/bin/python-3.9.1/lib/python3.9/site-packages <br>
+
+<< Update from here >>
+
+
+
 
 * Try to install the default sip and PyQT5 although this usually does not work
 ```Console
