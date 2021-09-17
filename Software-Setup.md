@@ -75,7 +75,7 @@ python -m pip install --upgrade pip
 python -m pip install --upgrade pip setuptools wheel
 ```
 
-* Try to install the default sip and PyQT5 although this usually does not work
+* Install PyQt5 dependancies 
 
 ```Console
 sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
