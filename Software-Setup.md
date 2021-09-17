@@ -63,6 +63,7 @@ sudo update-alternatives --install $(which python) python $(readlink -f $(which 
 sudo update-alternatives --install $(which python) python $(readlink -f $(which python2)) 2
 sudo update-alternatives --config python
 ```
+<sub>*Select Python 3.9.1 option when prompted</sub>
 
 * Restart the PI
 * Verify that default python points to 3.9.1 `python -V` more detail `python -m site`
