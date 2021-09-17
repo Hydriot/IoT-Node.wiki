@@ -30,34 +30,39 @@ This will help you configure your Rasberry Pi.
 ### Terminal (Can be done remotely)
 Connect remotely using PowerShell [ssh pi@x.x.x.x]
 
-* Update the Raspberry Pi
+* Update the Raspberry Pi and prepare for Python installation
 ```Console
-sudo apt update
-sudo apt full-upgrade
+sudo apt-get update
 sudo apt-get install -y build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev
 ```
-* Prepare installation location (Might need to redo chown on the installer folder)
+* Get installers
 ```Console
 sudo mkdir /home/installers
-sudo chown pi -R /home/installers
 cd /home/installers
+sudo wget https://www.python.org/ftp/python/3.9.1/Python-3.9.1.tar.xz
 ```
-* Install a new instance of Python 3.9.1 [Details](https://itheo.tech/install-python-3-9-on-raspberry-pi)
+
+* Install a new instance of Python 3.9.1
 
 ```Console
-sudo wget https://www.python.org/ftp/python/3.9.1/Python-3.9.1.tar.xz
 sudo tar xf Python-3.9.1.tar.xz
 cd Python-3.9.1
-./configure --prefix=/usr/bin/python-3.9.1
+./configure --prefix=/usr/local/opt/python-3.9.1
 make -j 4
 sudo make altinstall
-python3 -V
 ```
-* Make Python 3.9.1 the default (Restart after making change) update alias in `sudo nano ~/.bashrc`
 
-> alias python=/usr/bin/python-3.9.1/bin/python3.9 <br>
-> alias python2=/usr/bin/python2.7 <br>
-> alias python3=/usr/bin/python-3.9.1/bin/python3.9 <br>
+* Remove temp files
+cd /home/installers
+sudo rm -R -f Python-3.9.1
+sudo rm -R -f Python-3.9.1.tar.xz
+
+* Make Python 3.9.1 the default 
+```Console
+sudo update-alternatives --install $(which python) python $(readlink -f $(which python3.9)) 3
+sudo update-alternatives --install $(which python) python $(readlink -f $(which python2)) 2
+sudo update-alternatives --config python
+```
 
 * Restart the PI
 * Verify that default python points to 3.9.1 `python -V` more detail `python -m site`
