@@ -91,7 +91,6 @@ sudo wget https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.
 sudo tar -xzvf sip-4.19.25.tar.gz
 cd sip-4.19.25
 sudo python configure.py
-## The below action can take 5 hours, be warned.
 sudo make
 sudo make install
 cd ..
@@ -100,6 +99,7 @@ sudo wget https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e92
 sudo tar -xzvf PyQt5-5.15.4.tar.gz
 cd PyQt5-5.15.4
 sudo python configure.py --sip /usr/local/opt/python-3.9.1/bin/sip
+## The below action can take 5 hours, be warned.
 sudo make
 sudo make install
 cd ..
