@@ -98,7 +98,7 @@ cd ..
 sudo wget https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz
 sudo tar -xzvf PyQt5-5.15.4.tar.gz
 cd PyQt5-5.15.4
-sudo python configure.py
+sudo python configure.py --sip /usr/local/opt/python-3.9.1/bin/sip
 sudo make
 sudo make install
 cd ..
