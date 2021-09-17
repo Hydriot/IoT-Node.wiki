@@ -91,6 +91,7 @@ sudo wget https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.
 sudo tar -xzvf sip-4.19.25.tar.gz
 cd sip-4.19.25
 sudo python configure.py
+## The below action can take 5 hours, be warned.
 sudo make
 sudo make install
 cd ..
