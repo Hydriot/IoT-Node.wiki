@@ -82,7 +82,7 @@ sudo apt-get install qt5-default pyqt5-dev pyqt5-dev-tools
 ```
 
 ### Manually Install PyQt5
-<sub>The default PyQt5 does not install from PIP [SIP | PYQT5] for Raspberry Pi, needs to be installed manually (Take a decent amount of hours)</sub>
+<sub>The default PyQt5 does not install from PIP for Raspberry Pi, takes a couple of hours but can install manually</sub>
 
 ```Console
 cd /home/installers
@@ -109,14 +109,8 @@ cd PyQt5_sip-12.9.0
 sudo python setup.py install
 cd ..
 ```
-* [SIP 4.19.24](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.24/sip-4.19.24.tar.gz)
-* [SIP 4.19.25](https://www.riverbankcomputing.com/static/Downloads/sip/4.19.25/sip-4.19.25.tar.gz)
-* [PyQt5 5.15.4](https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz)
-* [PyQt5-5.15.5.dev](https://riverbankcomputing.com/pypi/packages/PyQt5/PyQt5-5.15.5.dev2108100905.tar.gz#md5=b39c03d821123c37715daffb0c1c3bb1)
 
-<sub>I have experienced various issues with the PyQt5 manual installation (a) The aliases do not work need to install using the full path to python and (b) when using the full path it does not get installed to the same site-packages folder that the normal pip installations. </sub>
-
-<sub>When you have strange mismatch issues, ensure you check that installations happen on the right version through `python -m pip list` and check with normal ls in all the site-package folders that the package is in the same folder that the other pip modules using `python -m site` the source for these files can be found on [riverbankcomputing (Official Source)](https://riverbankcomputing.com/pypi/packages)</sub>
+<sub>The source for these files can be found on [riverbankcomputing (Official Source)](https://riverbankcomputing.com/pypi/packages)</sub>
 
 * Install the necessary Python libraries
 ```Console
