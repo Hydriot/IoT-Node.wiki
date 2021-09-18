@@ -138,3 +138,9 @@ sudo chown pi -R /home/pi/hydriot/IoT-Node/
 * Install Python Extensions (Python, Code Runner)
 * Select Interpretor > Cntr+Shift+P > Python: Select Interpreter (If Python 3.9.1 is not available add the below location)
 > /usr/local/opt/python-3.9.1/bin/python3.9
+
+* Ensure the date and time is correct, if it is out with more than 5min it will not persist values
+```Console
+date
+```
+<sub>Ensure your timezone is correct `sudo raspi-config` and if need be set manually (though this should not be necessary `sudo date -s '2021-09-18 13:04:00'` </sub>
