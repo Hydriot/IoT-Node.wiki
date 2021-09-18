@@ -30,4 +30,4 @@
  	]
 }
 ```
-
+* Remember not to use the normal run in the top right when working remotely, then you need to use this special debug run (Cntr+D)
