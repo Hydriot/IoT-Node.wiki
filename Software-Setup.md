@@ -139,8 +139,12 @@ sudo chown pi -R /home/pi/hydriot/IoT-Node/
 * Select Interpretor > Cntr+Shift+P > Python: Select Interpreter (If Python 3.9.1 is not available add the below location)
 > /usr/local/opt/python-3.9.1/bin/python3.9
 
-* Ensure the date and time is correct, if it is out with more than 5min it will not persist values
+* Ensure the date and time is correct, if it is out with more than 5min it will not persist values. Use `date` to check.
+
+<sub>Fix time issues by correcting timezone and location in `sudo raspi-config` and syncornizing online with </sub>
+
 ```Console
-date
+sudo apt-get install ntp
+sudo service ntp restart
+sudo service ntp status
 ```
-<sub>Ensure your timezone is correct `sudo raspi-config` and if need be set manually (though this should not be necessary `sudo date -s '2021-09-18 13:04:00'` </sub>
