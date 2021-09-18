@@ -135,4 +135,5 @@ sudo chown pi -R /home/pi/hydriot/IoT-Node/
 ```
 * Setup VS Code
 * Install Python Extensions (Python, Code Runner)
-* Select Interpretor > Cntr+Shift+P > Python: Select Interpreter
+* Select Interpretor > Cntr+Shift+P > Python: Select Interpreter (If Python 3.9.1 is not available add the below location)
+> /usr/local/opt/python-3.9.1/bin/python3.9
