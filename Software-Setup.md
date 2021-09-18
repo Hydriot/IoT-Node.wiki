@@ -141,7 +141,7 @@ sudo chown pi -R /home/pi/hydriot/IoT-Node/
 
 * Ensure the date and time is correct, if it is out with more than 5min it will not persist values. Use `date` to check.
 
-<sub>Fix time issues by correcting timezone and location in `sudo raspi-config` and syncornizing online with </sub>
+<sub>Fix time issues by correcting timezone and location in `sudo raspi-config` and syncornizing online with: </sub>
 
 ```Console
 sudo apt-get install ntp
