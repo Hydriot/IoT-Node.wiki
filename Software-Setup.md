@@ -117,7 +117,8 @@ cd ..
 ```Console
 python -m pip install dependency-injector
 python -m pip install asyncio
-python -m pip install wiringpi
+## The latest wiringpi does not work on the pi 3 (Version I am using)
+python -m pip install wiringpi==2.46.0
 python -m pip install smbus
 python -m pip install requests
 python -m pip install RPi.GPIO
