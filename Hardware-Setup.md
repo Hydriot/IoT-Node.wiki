@@ -1,9 +1,10 @@
 # How to setup the Hydriot IoT Hardware
 
 ## Breadboard and Raspberry Pi
-
-
 ![Raspberry Pi - Breadboard](https://raw.githubusercontent.com/Hydriot/IoT-Node/main/resources/breadboard.jpg)
+
+## GPIO Holistic Configuration
+![GPIO Configuration](https://raw.githubusercontent.com/Hydriot/IoT-Node/main/resources/hydriot-node-setup.jpg)
 
 ## Adding the sensors
 
